@@ -1,5 +1,4 @@
-// problem 1
-//lower to upper
+
 
 const formatValue = (name: string) => {
   const upper = name.toUpperCase();
@@ -7,9 +6,8 @@ const formatValue = (name: string) => {
 };
 
 formatValue("KaderMama");
-// console.log(formatValue("Kadermama"))
 
-//problem2
+
 
 const getLength = (name: string): number => {
   const getL = name.length;
@@ -17,9 +15,7 @@ const getLength = (name: string): number => {
 };
 
 getLength("aperAfsosLeauge");
-// console.log(getLength("aperAfsosLeauge"))
 
-//problem3
 
 class Person {
   name: string;
@@ -33,7 +29,7 @@ class Person {
   getDetails() {
     const info = `Name: ${this.name}, age: ${this.age} `;
 
-    // console.log(typeof stringformat)
+    
     return info;
   }
 }
@@ -41,9 +37,7 @@ class Person {
 const person1 = new Person("Ali", 20);
 
 person1.getDetails();
-// console.log(person1.getDetails())
 
-//problem 4
 
 type productType = {
   title: string;
@@ -59,13 +53,11 @@ const products: productType = [
 
 const filterByRating = (products: productType) => {
   const ratingHigh = products.filter((prduct) => prduct.rating >= 4);
-  // console.log(ratingHigh)
+  
   return ratingHigh;
 };
 filterByRating(products);
-// console.log(filterByRating(products))
 
-//problem-5
 
 type Users = {
   id: number;
@@ -113,23 +105,7 @@ const filterActiveUsers = (users: Users): Users => {
   return newArray;
 };
 filterActiveUsers(users);
-// console.log(filterActiveUsers(users))
 
-//Another way
-// const filterActiveUsers =(users: Users)=>{
-//        const newArray:Users = [];
-//     for(let user of users){
-//         if(user.isActive === true){
-//               newArray.push(user)
-//         }
-//     }
-//     return newArray;
-
-// }
-
-// console.log(filterActiveUsers(users))
-
-//Problem-6
 
 interface Book {
   title: string;
@@ -151,10 +127,10 @@ const printBookDetails = (myBook: Book):string => {
   return newmyBook;
 };
 printBookDetails(myBook)
-// console.log(printBookDetails(myBook));
 
 
-//problem 7
+
+
  
 const arr1: number[] = [30, 31, 33, 35]
 const arr2: number[] = [20, 25, 31, 35]
@@ -211,14 +187,13 @@ const getUniqueValues =(arr1: number[], arr2: number[])=>{
 
 }
 getUniqueValues(arr1, arr2)
-// console.log(getUniqueValues(arr1, arr2))
 
 
 
 
 
-//problem 8
-//discount in percentage 
+
+
 
 type Productss= {
     name:string;
@@ -259,7 +234,7 @@ const calculateTotalPrice=(productss: Productss[]): number=>{
            
              const  perPrice = item.quantity * item.price
         if(item.discount){
-        //   const  perPrice = item.quantity * item.price
+        
           const DiscountPrice = perPrice * (item.discount / 100);
              const priceAfterDiscount = perPrice - DiscountPrice
              const totalPrice = accumulation.inTotal + priceAfterDiscount;
@@ -267,7 +242,7 @@ const calculateTotalPrice=(productss: Productss[]): number=>{
                return accumulation;
         } else{
 
-            // const  perPrice = item.quantity * item.price;
+            
              const totalPrice = perPrice +  accumulation.inTotal;
               accumulation.inTotal = totalPrice;
               return accumulation;
@@ -281,4 +256,4 @@ const calculateTotalPrice=(productss: Productss[]): number=>{
   return total.inTotal;
 }
 calculateTotalPrice(productss)
-// console.log(calculateTotalPrice(productss))
+
